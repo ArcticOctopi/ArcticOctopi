@@ -1,6 +1,8 @@
 ## Hi there 👋
 
-- My name is Ian. I'm a student at University of Illinois, currently working on my Master's in Weather and Climate Data Analytics
+- My name is Ian. I'm a student at University of Illinois, currently working on my Master's in Weather and Climate Data Analytics.
+
+- I enjoy soaring and playing board games. 
 
 <!--
 **ArcticOctopi/ArcticOctopi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
